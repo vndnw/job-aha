@@ -1,19 +1,19 @@
 # 📄 Job Crawling Report
-**🕒 Time:** `2026-12-18 16:15:55`
+**🕒 Time:** `2026-12-18 21:09:26`
 
 ## 📌 Log Output
 
 ```log
-[16:15:55] 🚀 Starting crawl and save process...
-[16:15:55] 🚀 Starting to crawl all pages...
+[21:09:26] 🚀 Starting crawl and save process...
+[21:09:26] 🚀 Starting to crawl all pages...
 
-[16:15:56] ✗ Error crawling page 1: HTTP 401: Unauthorized
-[16:15:56] 🔄 Retrying page 1 (attempt 2/3)
-[16:15:57] ✗ Error crawling page 1: HTTP 401: Unauthorized
-[16:15:57] 🔄 Retrying page 1 (attempt 3/3)
-[16:15:59] ✗ Error crawling page 1: HTTP 401: Unauthorized
-[16:15:59] ❌ Failed to crawl page 1 after 3 attempts
-[16:15:59] ❌ Failed to fetch first page
-[16:15:59] ❌ No data crawled, exiting...
+[21:09:27] ✗ Error crawling page 1: HTTP 401: Unauthorized
+[21:09:27] 🔄 Retrying page 1 (attempt 2/3)
+[21:09:28] ✗ Error crawling page 1: HTTP 401: Unauthorized
+[21:09:28] 🔄 Retrying page 1 (attempt 3/3)
+[21:09:30] ✗ Error crawling page 1: HTTP 401: Unauthorized
+[21:09:30] ❌ Failed to crawl page 1 after 3 attempts
+[21:09:30] ❌ Failed to fetch first page
+[21:09:30] ❌ No data crawled, exiting...
 
 ```
