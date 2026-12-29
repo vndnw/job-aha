@@ -1,19 +1,19 @@
 # 📄 Job Crawling Report
-**🕒 Time:** `2026-12-29 11:03:45`
+**🕒 Time:** `2026-12-29 18:52:06`
 
 ## 📌 Log Output
 
 ```log
-[11:03:45] 🚀 Starting crawl and save process...
-[11:03:45] 🚀 Starting to crawl all pages...
+[18:52:06] 🚀 Starting crawl and save process...
+[18:52:06] 🚀 Starting to crawl all pages...
 
-[11:03:47] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-[11:03:47] 🔄 Retrying page 1 (attempt 2/3)
-[11:03:49] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-[11:03:49] 🔄 Retrying page 1 (attempt 3/3)
-[11:03:51] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
-[11:03:51] ❌ Failed to crawl page 1 after 3 attempts
-[11:03:51] ❌ Failed to fetch first page
-[11:03:51] ❌ No data crawled, exiting...
+[18:52:08] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[18:52:08] 🔄 Retrying page 1 (attempt 2/3)
+[18:52:10] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[18:52:10] 🔄 Retrying page 1 (attempt 3/3)
+[18:52:12] ✗ Error crawling page 1: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+[18:52:12] ❌ Failed to crawl page 1 after 3 attempts
+[18:52:12] ❌ Failed to fetch first page
+[18:52:12] ❌ No data crawled, exiting...
 
 ```
